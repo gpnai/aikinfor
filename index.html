@@ -1,23 +1,749 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+<title>2027 운전자보험 만기환급형 vs 순수보장형 비교 가이드</title>
+<meta name="description" content="2027년 적용 운전자보험 만기환급형과 순수보장형의 적립보험료·사업비 공제 구조, 연말정산 세액공제, 중도해지 환급률 및 3종 시뮬레이션을 비교 정리했습니다.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="운전자보험 만기환급 에디터">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="운전자보험 만기환급 인사이트">
+<meta property="og:title" content="2027 운전자보험 만기환급형 vs 순수보장형 비교 가이드">
+<meta property="og:description" content="2027년 적용 운전자보험 만기환급형과 순수보장형의 적립보험료·사업비 공제 구조, 연말정산 세액공제, 중도해지 환급률 및 3종 시뮬레이션을 비교 정리했습니다.">
+<meta property="article:published_time" content="2026-12-30T22:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-30T22:00:00+09:00">
+<meta name="twitter:card" content="summary">
+<!-- ▼ 배포 전 URL 수정은 이 한 블록(canonical, og:url, WebSite/WebPage 연결)만 변경하세요 ▼ -->
+<link rel="canonical" href="https://aikinfor.aiwantinsure.com/">
+<meta property="og:url" content="https://aikinfor.aiwantinsure.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://aikinfor.aiwantinsure.com/#website",
+      "url": "https://aikinfor.aiwantinsure.com/",
+      "name": "운전자보험 만기환급 인사이트"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "#webpage",
+      "url": "https://aikinfor.aiwantinsure.com/",
+      "isPartOf": { "@id": "https://aikinfor.aiwantinsure.com/#website" }
+    }
+  ]
+}
+</script>
+<!-- ▲ 여기까지만 수정하면 HTML 본문·하단 JSON-LD는 수정 불필요 ▲ -->
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;line-height:1.72;color:#1b2430;background:#f8fafc}
+.wrap{max-width:920px;margin:0 auto;padding:24px 18px 48px;background:#fff}
+header.doc-head{border-bottom:2px solid #e2e8f0;padding-bottom:20px;margin-bottom:22px}
+.kicker{display:inline-block;font-size:.82rem;font-weight:700;color:#1d4ed8;background:#eff6ff;padding:4px 10px;border-radius:4px;margin-bottom:10px}
+h1{font-size:1.85rem;line-height:1.3;margin:0 0 14px;color:#0f172a;letter-spacing:-.02em}
+.byline{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.88rem;color:#475569;background:#f1f5f9;padding:12px 14px;border-radius:8px;margin-bottom:16px}
+.byline-item strong{color:#0f172a}
+.bluf-box{background:#eff6ff;border-left:4px solid #1d4ed8;padding:16px 18px;border-radius:0 8px 8px 0}
+.bluf-title{font-size:.95rem;font-weight:700;color:#1e3a8a;margin:0 0 6px}
+.bluf-box p{margin:0;font-size:.97rem;color:#1e293b}
+.methodology{background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:16px 18px;margin-bottom:22px;font-size:.92rem}
+.methodology h2{font-size:1.05rem;margin:0 0 8px;color:#0f172a;border:0;padding:0}
+.methodology p{margin:0 0 8px}
+.methodology ul{margin:8px 0 0;padding-left:20px}
+.methodology li{margin-bottom:4px}
+.methodology a{color:#1d4ed8;text-decoration:underline;word-break:break-all}
+.toc-nav{background:#ffffff;border:1px solid #e2e8f0;border-radius:8px;padding:14px 18px;margin-bottom:28px}
+.toc-title{font-size:.95rem;font-weight:700;margin:0 0 8px;color:#0f172a}
+.toc-nav ol{margin:0;padding-left:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 16px;font-size:.92rem}
+.toc-nav a{color:#334155;text-decoration:none}
+.toc-nav a:hover{color:#1d4ed8;text-decoration:underline}
+article section{margin-bottom:34px}
+h2{font-size:1.38rem;line-height:1.38;color:#0f172a;border-bottom:1px solid #e2e8f0;padding-bottom:8px;margin:0 0 14px}
+h3{font-size:1.1rem;line-height:1.42;color:#1e293b;margin:20px 0 10px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:6px}
+.table-wrap{overflow-x:auto;margin:14px 0 18px;border:1px solid #cbd5e1;border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:560px;background:#fff}
+caption{text-align:left;font-weight:700;font-size:.9rem;color:#334155;padding:10px 12px;background:#f1f5f9;border-bottom:1px solid #cbd5e1}
+th,td{padding:10px 12px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+thead th{background:#f8fafc;color:#0f172a;font-weight:700}
+tbody th{background:#fcfdff;color:#0f172a;font-weight:600}
+.formula-box{background:#f8fafc;border:1px dashed #94a3b8;padding:12px 16px;border-radius:6px;font-size:.93rem;margin:12px 0 16px}
+.sim-card{border:1px solid #cbd5e1;border-radius:8px;padding:16px 18px;margin-bottom:20px;background:#fcfdff}
+.sim-card h3{margin-top:0;color:#1e3a8a}
+.faq-item{border-bottom:1px solid #e2e8f0;padding:12px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-item h3{margin:0 0 8px;font-size:1.05rem;color:#0f172a}
+footer.doc-foot{margin-top:36px;padding-top:18px;border-top:2px solid #e2e8f0;font-size:.86rem;color:#475569}
+footer.doc-foot p{margin:0 0 6px}
+@media(max-width:640px){
+  .wrap{padding:16px 14px 36px}
+  h1{font-size:1.48rem}
+  h2{font-size:1.22rem}
+  .toc-nav ol{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "#webpage",
+      "name": "2027 운전자보험 만기환급형 vs 순수보장형 비교 가이드",
+      "description": "2027년 적용 운전자보험 만기환급형과 순수보장형의 적립보험료·사업비 공제 구조, 연말정산 세액공제, 중도해지 환급률 및 3종 시뮬레이션을 비교 정리했습니다.",
+      "inLanguage": "ko",
+      "isAccessibleForFree": true,
+      "mainEntity": { "@id": "#article" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "#publisher",
+      "name": "운전자보험 만기환급 인사이트"
+    },
+    {
+      "@type": "Person",
+      "@id": "#author",
+      "name": "운전자보험 만기환급 에디터",
+      "jobTitle": "운전자보험 만기환급 약관·제도 데이터 분석 에디터",
+      "description": "보험업감독규정, 소득세법 보장성보험 과세·공제 기준 및 손해보험 표준약관을 기반으로 운전자보험의 환급 구조와 비용 효율을 분석합니다.",
+      "knowsAbout": [
+        "운전자보험 만기환급",
+        "적립보험료 및 사업비 공제 구조",
+        "순수보장형 vs 만기환급형 비교",
+        "소득세법 제59조의4 보장성보험료 세액공제",
+        "변호사선임비용 자기부담금 50% 개정 약관",
+        "무해지·저해지 환급형 해약환급금"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "#article",
+      "headline": "2027 운전자보험 만기환급형 vs 순수보장형 비교 가이드",
+      "description": "2027년 적용 운전자보험 만기환급형과 순수보장형의 적립보험료·사업비 공제 구조, 연말정산 세액공제, 중도해지 환급률 및 3종 시뮬레이션을 비교 정리했습니다.",
+      "inLanguage": "ko",
+      "isAccessibleForFree": true,
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "mainEntityOfPage": { "@id": "#webpage" },
+      "author": { "@id": "#author" },
+      "publisher": { "@id": "#publisher" },
+      "about": {
+        "@type": "Thing",
+        "name": "운전자보험 만기환급"
+      },
+      "mentions": [
+        { "@type": "Thing", "name": "적립보험료" },
+        { "@type": "Thing", "name": "순수보장형 운전자보험" },
+        { "@type": "Thing", "name": "보장성보험료 세액공제" },
+        { "@type": "Thing", "name": "변호사선임비용 특약" },
+        { "@type": "Thing", "name": "내보험찾아줌 휴면보험금" }
+      ],
+      "citation": [
+        "보험업감독규정 제7-45조 및 제7-46조(보험상품의 비교·공시 등)",
+        "금융소비자 보호에 관한 법률 제19조 및 제46조(설명의무·청약철회권)",
+        "소득세법 제59조의4 제1항 및 동법 시행령 제118조의4(보장성보험료 세액공제)",
+        "금융감독원 소비자경보(운전자보험 가입 시 유의사항 및 보험 갈아타기 주의)",
+        "금융감독원 권고 2026년 1월 운전자보험 변호사선임비용 자기부담금 50% 및 심급별 한도 개편"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "운전자보험 만기환급형에 가입하면 내가 낸 보험료 100%를 다 돌려받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "모든 계약이 총납입보험료의 100%를 돌려받는 것은 아니며, 실제 만기환급률은 적립보험료 비중과 사업비 공제 수준에 따라 총납입액의 50%대부터 100% 수준까지 설계별로 달라집니다. 보험료에서 보장보험료와 계약체결·관리비용인 사업비를 먼저 차감한 잔액만 공시이율로 적립되므로, 가입 전 상품설명서의 만기 시 예상환급률 표를 확인해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "운전자보험은 만기환급형과 순수보장형 중 어느 쪽이 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026~2027년 기준 법령·약관 변화가 잦은 운전자보험 특성상 월 1만~2만원대 순수보장형으로 가입하고 차액을 별도 예·적금으로 운용하는 편이 유동성과 실질 수익 면에서 유리한 경우가 많습니다. 만기환급형은 사업비 차감과 장기간 자금 동결이 발생하므로 강제 저축 목적 외에는 비용 효율이 낮아질 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "만기환급형 운전자보험도 연말정산 세액공제를 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "소득세법 제59조의4 및 동법 시행령 제118조의4에 따라 만기환급금이 총납입보험료를 초과하지 않는 보장성보험에 해당하면 근로소득자 연말정산 시 연 100만원 한도에서 12%(지방소득세 포함 실질 13.2%) 세액공제를 받을 수 있습니다. 반대로 만기환급금이 총납입보험료를 초과하는 저축성 설계 상품은 세액공제 대상에서 제외됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "만기환급형 운전자보험을 중도 해지하면 원금을 돌려받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가입 후 1~5년 이내 초기 구간에 중도 해지하면 계약체결비용 등 초기 사업비 공제로 인해 해약환급금이 납입원금보다 현저히 적거나 0원에 가까울 수 있습니다. 특히 무해지·저해지 환급형으로 설계한 경우에는 납입기간 중 해지 시 환급금이 아예 없거나 일반형 대비 50% 이하로 축소됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2026년 변호사선임비용 개정 이후 기존 만기환급형 운전자보험을 해지하고 갈아타야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2022~2025년에 가입한 기존 운전자보험은 자기부담금 없는 통합한도형 변호사선임비용 약관이 유지되는 경우가 많으므로 무조건 해지하고 갈아타면 오히려 불리해질 수 있습니다. 2026년 이후 신규 가입분부터 자기부담금 50% 및 심급별 한도 분리(또는 현물급부형)가 적용되므로, 기존 계약을 유지하면서 부족한 특약만 추가 보완하는 방안이 합리적입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "자동차보험도 운전자보험처럼 만기환급형이 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "자동차보험은 자동차손해배상 보장법에 따라 매년 가입해야 하는 1년 단위 의무보험이자 전액 소멸성 구조이므로 만기환급형 상품이 존재하지 않습니다. 반면 운전자보험은 운전자의 형사적·행정적 책임 비용을 보장하는 임의가입 장기손해보험으로, 계약자의 선택에 따라 적립보험료를 붙여 만기환급형으로 설계할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "운전자보험 만기가 지난 환급금을 늦게 청구하면 이자가 계속 붙나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "운전자보험 만기일 이후에도 환급금을 청구하지 않으면 약관상 경과 기간에 따라 적용 이율이 대폭 축소되며, 만기일로부터 3년이 지나 소멸시효가 완성되면 휴면보험금으로 분류되어 이자가 전혀 붙지 않습니다. 미청구 만기보험금과 휴면보험금은 생명·손해보험협회 내보험찾아줌 포털에서 본인인증 후 조회 및 청구할 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="doc-head">
+  <span class="kicker">2027년 적용 기준 · 운전자보험 약관·세제·수익성 정밀 분석</span>
+  <h1>운전자보험 만기환급형 vs 순수보장형 구조·수익·해지 분기점 완벽 가이드</h1>
+  <div class="byline">
+    <span class="byline-item"><strong>발행 주체:</strong> 운전자보험 만기환급 인사이트</span>
+    <span class="byline-item"><strong>작성자:</strong> 운전자보험 만기환급 에디터 (약관·제도 데이터 분석 에디터)</span>
+    <span class="byline-item"><strong>적용 대상 연도:</strong> 2027년</span>
+    <span class="byline-item"><strong>최초 작성·최종 팩트체크 검증일:</strong> <time datetime="2026-12-30">2026년 12월 30일</time></span>
+  </div>
+  <div class="bluf-box">
+    <p class="bluf-title">핵심 결론 요약 (BLUF)</p>
+    <p>운전자보험 만기환급금은 보험사가 별도로 지급하는 보너스가 아니라, 가입자가 매월 추가로 납입한 적립보험료에서 사업비를 먼저 차감한 뒤 공시이율로 적립한 금액입니다. 2026년 1월 시행된 변호사선임비용 자기부담금 50% 신설 등 도로교통·약관 개정 주기가 빠른 2027년 환경에서는, 20년 만기환급형에 자금을 묶기보다 저렴한 순수보장형으로 가입하고 차액을 별도 저축으로 운용하는 편이 환급 유동성과 세후 실질 자산 면에서 유리한 경우가 많습니다.</p>
+  </div>
+</header>
+
+<aside class="methodology">
+  <h2>작성·검증 주체 및 산정 기준·공식 조회 경로</h2>
+  <p>본 문서는 <strong>운전자보험 만기환급 인사이트</strong>의 편집 기준에 따라 <strong>운전자보험 만기환급 에디터</strong>가 보험업감독규정, 소득세법, 금융소비자 보호에 관한 법률 및 금융감독원 보도자료·소비자경보를 교차 검증해 작성했습니다. 본문의 비용·환급률 비교표는 순수보장형 월 보장보험료를 기준 지수 <code>100.0</code>으로 놓은 표준화 모델이며, 개별 계약의 확정 보험료와 해약환급금, 적용 공시이율은 가입자의 연령·상해급수·특약 구성 및 보험사별 사업비율에 따라 달라집니다.</p>
+  <ul>
+    <li>법령·행정규칙 원문 조회(보험업감독규정·소득세법·금소법): <a href="https://www.law.go.kr" target="_blank" rel="noopener noreferrer">국가법령정보센터</a></li>
+    <li>금융소비자경보·민원·제도 안내 조회: <a href="https://fine.fss.or.kr" target="_blank" rel="noopener noreferrer">금융감독원 금융소비자정보포털 파인(FINE)</a></li>
+    <li>보장성보험 공시 및 금융상품 통합 비교: <a href="https://finlife.fss.or.kr" target="_blank" rel="noopener noreferrer">금융감독원 금융상품 한눈에</a></li>
+    <li>보험사별 운전자보험·보장성보험 온라인 비교: <a href="https://www.e-insmarket.or.kr" target="_blank" rel="noopener noreferrer">온라인 보험슈퍼마켓 보험다모아</a></li>
+    <li>손해보험사별 상품공시실 및 약관·해약환급금 공시 조회: <a href="https://www.knia.or.kr" target="_blank" rel="noopener noreferrer">손해보험협회</a></li>
+    <li>만기 경과 미청구 환급금 및 휴면보험금 통합 조회·청구: <a href="https://cont.insure.or.kr" target="_blank" rel="noopener noreferrer">내보험찾아줌(생·손보협회)</a></li>
+  </ul>
+</aside>
+
+<nav class="toc-nav" aria-label="문서 목차" data-nosnippet>
+  <p class="toc-title">문서 목차</p>
+  <ol>
+    <li><a href="#sec-1">운전자보험 만기환급 구조와 순수보장형 원리</a></li>
+    <li><a href="#sec-2">환급 유형·세액공제 요건 및 2027년 약관 변화</a></li>
+    <li><a href="#sec-3">사업비 공제·기준 지수 100.0 손익분기점 분석</a></li>
+    <li><a href="#sec-4">중도해지 손실·분쟁 사례와 오해 vs 규정 대조</a></li>
+    <li><a href="#sec-5">조건 변경 전·후 실전 시뮬레이션 3종 및 실행 절차</a></li>
+    <li><a href="#faq">운전자보험 만기환급 자주 묻는 질문 7선</a></li>
+  </ol>
+</nav>
+
+<main>
+<article>
+<section id="sec-1">
+  <h2>1. 운전자보험 만기환급 구조와 순수보장형 핵심 원리</h2>
+  <p>운전자보험 만기환급형은 사고 위험 보장에 쓰이는 소멸성 보장보험료에 만기 시 돌려받기 위한 적립보험료를 합산해 납입하는 장기손해보험 구조입니다. 반면 순수보장형은 적립보험료가 0원(또는 극소액)으로 설계되어 동일한 형사합의금·벌금·변호사선임비용 담보를 더 낮은 월 보험료로 유지하는 대신 만기 시 환급금이 발생하지 않습니다(근거: 보험업감독규정 제7-45조, 2027년 적용).</p>
+
+  <h3>1-1. 영업보험료 3분할 구조와 적립보험료 작동 원리</h3>
+  <p>계약자가 매달 납입하는 운전자보험 영업보험료는 위험 보장에 쓰이는 보장보험료, 환급 재원으로 쌓이는 적립보험료, 회사의 계약 체결·유지 비용인 부가보험료(사업비) 세 가지로 분해됩니다. 만기환급금은 적립보험료 전액이 그대로 쌓이는 것이 아니라 약관상 정해진 계약체결비용과 계약관리비용을 먼저 차감한 순적립액에 공시이율을 복리로 부리해 산출됩니다(근거: 보험업감독업무시행세칙 제7-45조 관련 기초서류 기준).</p>
+  <div class="formula-box">
+    <strong>만기환급금 산정 구조식:</strong><br>
+    만기환급금 = 누적(납입 적립보험료 - 적립부분 사업비) × 공시이율 부리액 ± (갱신형 특약 대체충당액 및 중도인출 차감액)
+  </div>
+  <p>따라서 동일한 보장 특약을 선택했더라도 만기환급률 목표(예: 총납입보험료의 70%, 90%, 100%)를 높게 설정할수록 적립보험료와 그에 연동되는 적립부분 사업비 부담이 함께 커집니다. 특히 최저보증이율(통상 경과기간에 따라 연 0.3~1.5% 수준)과 시중 공시이율 변동에 따라 실제 만기 수령액은 청약 시 안내된 예시 금액과 차이가 날 수 있으므로, 계약자는 상품설명서상 보장보험료와 적립보험료의 분리 내역을 반드시 확인해야 합니다(근거: 금융소비자 보호에 관한 법률 제19조, 2027년 적용).</p>
+
+  <h3>1-2. 자동차보험(소멸성) vs 운전자보험(만기환급형·순수보장형) 비교</h3>
+  <p>운전자가 가입하는 두 대표 상품 중 자동차보험은 의무가입 민사배상 보험으로 1년마다 전액 소멸되며, 운전자보험은 형사·행정적 비용 손해를 보장하는 임의가입 장기보험이므로 선택에 따라 만기환급형과 순수보장형으로 나뉩니다. 두 보험의 성격과 환급 구조를 혼동하면 중복 특약 가입이나 불필요한 적립보험료 지출로 이어집니다(근거: 자동차손해배상 보장법 제5조·금융감독원 소비자경보 2023-5호).</p>
+  <div class="table-wrap">
+    <table>
+      <caption>표 1. 자동차보험과 운전자보험(순수보장형·만기환급형) 핵심 구조 비교 (2027년 적용 기준)</caption>
+      <thead>
+        <tr>
+          <th scope="col">비교 항목</th>
+          <th scope="col">자동차보험</th>
+          <th scope="col">운전자보험 순수보장형</th>
+          <th scope="col">운전자보험 만기환급형</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">가입 의무 여부</th>
+          <td>법적 의무가입 (미가입 시 과태료)</td>
+          <td>선택 임의가입</td>
+          <td>선택 임의가입</td>
+        </tr>
+        <tr>
+          <th scope="row">핵심 보장 목적</th>
+          <td>타인 신체·재물 민사 손해배상</td>
+          <td>형사합의금·벌금·변호사비·상해</td>
+          <td>형사합의금·벌금·변호사비·상해</td>
+        </tr>
+        <tr>
+          <th scope="row">보험기간 설정</th>
+          <td>원칙 1년 단위 갱신</td>
+          <td>1~2년 단기 또는 3~20년 장기</td>
+          <td>통상 10~20년 장기</td>
+        </tr>
+        <tr>
+          <th scope="row">보험료 구성</th>
+          <td>보장보험료 + 사업비 (소멸성)</td>
+          <td>보장보험료 + 사업비 중심</td>
+          <td>보장보험료 + 적립보험료 + 사업비</td>
+        </tr>
+        <tr>
+          <th scope="row">만기 환급 여부</th>
+          <td>없음 (100% 소멸성)</td>
+          <td>없음 (또는 10% 미만 극소액)</td>
+          <td>약관상 적립금 만기 환급</td>
+        </tr>
+        <tr>
+          <th scope="row">약관 개정 대응성</th>
+          <td>매년 갱신 시 즉시 반영</td>
+          <td>부담 적은 리모델링·재가입 유리</td>
+          <td>장기 묶임으로 해지 손실 우려</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="sec-2">
+  <h2>2. 가입 유형별 환급 요건과 연말정산·세제·유지 기준</h2>
+  <p>운전자보험은 해지·만기 시점의 환급 설계 방식에 따라 순수보장형, 표준 만기환급형, 무·저해지 환급형으로 구분되며, 각각 중도해지 손실 폭과 연말정산 세액공제 적격 여부가 달라집니다. 또한 2026년 1월부터 변호사선임비용 특약 구조가 전면 개편되어 2027년 신규·갱신 가입 시 만기 설정 전략의 중요성이 한층 커졌습니다(근거: 금융감독원 운전자보험 약관 개정 권고, 2026~2027년 적용).</p>
+
+  <h3>2-1. 환급 유형별 요건 및 2026~2027년 핵심 담보 변화</h3>
+  <p>표준 만기환급형은 납입기간 중 해지 시에도 일정 비율의 해약환급금이 발생하지만, 무·저해지 환급형은 납입기간 중 해지환급금을 0원 또는 50% 이하로 제한하는 대신 월 보험료를 낮춘 구조입니다. 아울러 2026년 1월 이후 신규 가입하는 운전자보험은 변호사선임비용 특약에 가입자 자기부담금 50%가 신설되고 1심·2심·3심 심급별 한도가 분리되었으며, 일부 보험사는 자기부담금이 없는 현물급부형 법률서비스 특약을 병행 판매하고 있습니다(근거: 금융감독원 권고 및 손해보험사 개정 약관, 2026~2027년).</p>
+  <ul>
+    <li><strong>순수보장형(1~20년 만기):</strong> 적립보험료를 부가하지 않아 월 보험료가 가장 낮으며, 1~2년 단기 다이렉트 상품은 연납 또는 월납 소멸성으로만 운영됩니다.</li>
+    <li><strong>만기환급형(10~20년 만기):</strong> 계약 유지 및 완납 요건을 충족하고 만기 시점까지 피보험자가 생존(또는 약관상 만기 도래)할 때 적립금을 지급합니다.</li>
+    <li><strong>저해지·무해지 환급형:</strong> 납입 완료 전 중도해지 시 환급금이 0원(무해지)이거나 일반형의 30~50% 수준(저해지)이므로 중도 해지 가능성이 조금이라도 있는 운전자에게는 부적합합니다.</li>
+    <li><strong>핵심 담보 한도 체크포인트:</strong> 스쿨존(어린이보호구역) 벌금 최대 3,000만원(특정범죄 가중처벌 등에 관한 법률 제5조의13), 일반 벌금 2,000만원, 교통사고처리지원금(공탁금 선지급 포함), 자동차사고부상치료비(1~14급), 변호사선임비용(정액 심급별 분리+자부담 50%형 vs 현물급부형) 구성을 만기 구조와 함께 확인해야 합니다.</li>
+  </ul>
+
+  <h3>2-2. 연말정산 보장성보험료 세액공제 및 만기환급금 과세 기준</h3>
+  <p>근로소득자가 기본공제대상자를 피보험자로 하여 납입한 운전자보험료는 만기환급금이 총납입보험료를 초과하지 않는 경우에 한해 연 100만원 한도 내에서 12%(지방소득세 포함 실질 13.2%) 세액공제를 적용받습니다. 반면 적립보험료 비중을 과도하게 높여 만기환급금이 납입원금 합계를 초과하도록 설계한 계약은 저축성보험으로 분류되어 연말정산 세액공제 대상에서 제외됩니다(근거: 소득세법 제59조의4 제1항·동법 시행령 제118조의4 제2항, 2027년 적용).</p>
+  <div class="table-wrap">
+    <table>
+      <caption>표 2. 운전자보험 만기환급금 규모에 따른 연말정산 세액공제 및 이자소득 과세 기준 (2027년 적용)</caption>
+      <thead>
+        <tr>
+          <th scope="col">구분 기준</th>
+          <th scope="col">순수보장형</th>
+          <th scope="col">만기환급금 &le; 총납입보험료</th>
+          <th scope="col">만기환급금 &gt; 총납입보험료</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">세법상 분류</th>
+          <td>보장성보험</td>
+          <td>보장성보험</td>
+          <td>저축성 성격 계약</td>
+        </tr>
+        <tr>
+          <th scope="row">연말정산 세액공제</th>
+          <td>대상 (연 100만원 한도, 12%)</td>
+          <td>대상 (연 100만원 한도, 12%)</td>
+          <td>제외 (공제 불가)</td>
+        </tr>
+        <tr>
+          <th scope="row">만기 시 이자소득세</th>
+          <td>환급금 없음 (비과세)</td>
+          <td>원금 초과 이익 없어 과세 없음</td>
+          <td>초과 차익 15.4% 과세 검토 대상</td>
+        </tr>
+        <tr>
+          <th scope="row">실무 설계 비중</th>
+          <td>가장 보편적</td>
+          <td>일반적인 만기환급형 설계</td>
+          <td>일반 운전자보험에서는 드묾</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="sec-3">
+  <h2>3. 사업비 공제·공시이율·기회비용 및 손익분기점 분석</h2>
+  <p>만기환급형 운전자보험의 실질 수익률을 떨어뜨리는 가장 큰 요인은 적립보험료에서도 계약체결비용과 계약관리비용 등 사업비가 차감된다는 점과, 시중 은행 금리 대비 낮은 공시이율 부리 구조입니다. 동일 보장의 순수보장형 월 보험료를 기준 지수 <code>100.0</code>으로 설정할 때 만기환급형은 총납입 지수가 <code>220.0~350.0</code> 이상으로 높아지며, 20년 장기 보유 시 물가상승률과 기회비용을 감안하면 손익분기점을 넘기기 어렵습니다(근거: 보험업감독규정 제7-45조 제11항 계약체결비용지수 공시 기준).</p>
+
+  <h3>3-1. 적립보험료 사업비 차감 구조와 실질 환급률 산식</h3>
+  <p>소비자가 만기환급형 설계서에서 보는 '예상 환급률 80%' 또는 '100%' 수치는 납입한 돈 전체가 불어나서 돌아오는 수익률이 아니라, 본인이 추가로 낸 적립보험료 원금에서 사업비를 제한 금액이 장기 공시이율로 굴러가면서 가까스로 원금 일부를 회복한 결과입니다. 보험회사는 보장성보험의 계약체결비용지수와 부가보험료지수를 상품요약서와 협회 공시실에 의무 공시하므로, 가입 전 순수보장형과의 월 보험료 차액을 기준으로 실질 내부수익률(IRR)을 역산해 보아야 합니다(근거: 보험업감독규정 제7-46조 제1항 제1호 마목, 2027년 적용).</p>
+
+  <h3>3-2. 기준 지수 100.0 대비 만기환급형 vs 순수보장형 비용·손익분기점 비교</h3>
+  <p>만기환급형 가입의 기회비용을 객관적으로 검증하기 위해 순수보장형 월 납입액을 기준 지수 <code>100.0</code>으로 고정하고, 적립보험료 비중별 납입 지수, 초기 사업비 공제 부담, 만기 환급 지수 및 별도 예·적금 운용 대비 손익분기 구조를 비교하면 다음과 같습니다. 개인의 연령과 상해급수(1~3급), 특약 가입금액에 따른 확정 보험료는 각 보험사 온라인 계산기 및 보험다모아 공시 시스템에서 직접 산출·조회할 수 있습니다.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>표 3. 기준 지수 100.0 기반 운전자보험 유형별 납입·비용·환급 효율 비교 (20년 만기 표준 모델)</caption>
+      <thead>
+        <tr>
+          <th scope="col">비교 지표</th>
+          <th scope="col">순수보장형 (기준 모델)</th>
+          <th scope="col">부분환급형 (적립 중간)</th>
+          <th scope="col">만기원금수준 환급형 (적립 높음)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">월 납입 보험료 지수</th>
+          <td>100.0 (전액 보장·사업비)</td>
+          <td>220.0 ~ 270.0</td>
+          <td>300.0 ~ 380.0 이상</td>
+        </tr>
+        <tr>
+          <th scope="row">적립보험료 비중</th>
+          <td>0% (순수 소멸)</td>
+          <td>약 55% ~ 63%</td>
+          <td>약 67% ~ 74% 이상</td>
+        </tr>
+        <tr>
+          <th scope="row">적립금 사업비 선공제</th>
+          <td>해당 없음</td>
+          <td>초기 계약체결·유지비 차감</td>
+          <td>적립액 절대 규모 비례 증가</td>
+        </tr>
+        <tr>
+          <th scope="row">만기 예상 환급률(총납입 대비)</th>
+          <td>0%</td>
+          <td>약 55% ~ 70% 구간</td>
+          <td>약 90% ~ 100% 구간</td>
+        </tr>
+        <tr>
+          <th scope="row">초기 3년 내 해지 원금회수율</th>
+          <td>0% (해지 부담 경미)</td>
+          <td>약 10% ~ 35% (큰 손실)</td>
+          <td>약 25% ~ 45% (절대 손실액 큼)</td>
+        </tr>
+        <tr>
+          <th scope="row">차액 예·적금 대비 실질 우위</th>
+          <td>기준점 (유동성 최상)</td>
+          <td>은행 적금 대비 열위 가능성 높음</td>
+          <td>공시이율 하락 시 기회비용 최대</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="sec-4">
+  <h2>4. 실무 분쟁·중도해지 손실·흔한 오해와 실제 규정 대조</h2>
+  <p>운전자보험 만기환급과 관련된 금융민원과 분쟁의 상당수는 '원금 전액 보장 저축상품'으로 오인해 가입한 뒤 중도해지 시 원금 손실을 겪거나, 갱신형 특약의 보험료 인상분이 적립금에서 대체 충당되어 만기환급금이 크게 깎이는 상황에서 발생합니다. 청약철회권 행사 기한과 약관상 적립금 대체 규정을 사전에 파악해야 불완전판매 피해를 예방할 수 있습니다(근거: 금융감독원 금융민원 사례 및 표준약관).</p>
+
+  <h3>4-1. 중도해지 급감 구간과 갱신형 특약 혼재 시 환급금 축소 분기점</h3>
+  <p>보험회사는 계약 초기 1~7년 구간에 걸쳐 계약체결비용을 집중 상각하므로, 만기환급형 운전자보험을 5년 이내에 해지하면 납입한 적립보험료 원금조차 돌려받지 못하는 원금 손실 구간에 진입합니다. 또한 하나의 증권 안에 비갱신형 기본담보와 갱신형 특약(예: 일부 상해수술비·입원일당·자동차사고부상치료비 갱신형)이 함께 묶여 있을 경우, 갱신 시점마다 인상된 특약 보험료를 계약자의 적립보험료에서 우선 차감하는 구조가 작동해 20년 만기 시 실제 수령액이 청약 당시 예상 금액보다 대폭 줄어들 수 있습니다(근거: 손해보험 장기보험 표준약관 적립금 대체 규약).</p>
+  <ul>
+    <li><strong>청약철회권(금소법 제46조):</strong> 일반금융소비자는 보험증권 수령일로부터 15일(청약일로부터 30일 이내 중 빠른 날)까지 사유 불문 위약금 없이 청약을 철회하고 납입보험료 전액을 돌려받을 수 있습니다.</li>
+    <li><strong>품질보증해지(설명의무 위반 등):</strong> 약관·청약서 부본 미교부, 중요사항 설명 누락, 자필서명 미이행이 확인되면 계약 성립일로부터 3개월 이내에 계약을 취소하고 기납입보험료와 정해진 이자를 환급받을 수 있습니다(근거: 상법 제638조의3·보험업법 제95조의2).</li>
+    <li><strong>만기 후 미청구 이자 소멸:</strong> 만기 도래 후 청구하지 않으면 만기 후 경과 기간에 따라 이율이 급감하며, 만기일로부터 3년이 경과하면 휴면보험금으로 전환되어 이자 지급이 중단됩니다(근거: 상법 제662조 보험금청구권 소멸시효 3년·금융위 숨은보험금 안내).</li>
+  </ul>
+
+  <h3>4-2. 운전자보험 만기환급 흔한 오해 vs 실제 규정 대조 및 의사결정 분기표</h3>
+  <p>현장 상담이나 온라인 비교 과정에서 소비자가 가장 자주 혼동하는 만기환급 오해 5가지를 실제 규정과 대조하고, 가입자 상황별 최적 선택 분기점을 정리하면 다음과 같습니다.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>표 4. 운전자보험 만기환급 흔한 오해 vs 실제 규정 대조표 (2027년 기준)</caption>
+      <thead>
+        <tr>
+          <th scope="col">구분 항목</th>
+          <th scope="col">소비자의 흔한 오해</th>
+          <th scope="col">실제 약관·법령 규정 (팩트)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">만기 원금 100% 보장</th>
+          <td>만기환급형은 무조건 낸 돈 전액을 돌려준다.</td>
+          <td>적립보험료 비중·사업비·공시이율에 따라 50~100%까지 상이하며, 보장보험료는 소멸된다.</td>
+        </tr>
+        <tr>
+          <th scope="row">공짜 보장 착시</th>
+          <td>원금을 돌려받으니 20년간 보장을 공짜로 받은 셈이다.</td>
+          <td>20년간 묶인 추가 적립금의 예금이자·투자 기회비용과 인플레이션 손실이 보장 비용을 대신한 것이다.</td>
+        </tr>
+        <tr>
+          <th scope="row">갱신형과 만기환급</th>
+          <td>만기환급형이므로 만기 환급액은 가입 시 숫자가 확정된다.</td>
+          <td>갱신형 특약이 포함된 경우 갱신 보험료 인상분을 적립금에서 대체 충당해 만기환급금이 줄어든다.</td>
+        </tr>
+        <tr>
+          <th scope="row">중도 해지 환급금</th>
+          <td>5년쯤 내고 해지해도 내가 낸 적립 원금은 나온다.</td>
+          <td>초기 사업비 선공제 때문에 1~5년 내 해지 시 원금 대비 큰 손실이 발생하며, 무해지형은 0원이다.</td>
+        </tr>
+        <tr>
+          <th scope="row">약관 개정 시 갈아타기</th>
+          <td>최신 상품이 무조건 좋으니 기존 만기환급형은 해지하고 갈아탄다.</td>
+          <td>2026년 1월 이후 변호사선임비용 자부담 50% 신설로 2022~2025년 구계약 유지가 유리한 사례가 많다.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>표 5. 가입자 유형·목적별 운전자보험 만기 및 환급 유형 의사결정 분기표</caption>
+      <thead>
+        <tr>
+          <th scope="col">운전자 상황</th>
+          <th scope="col">권장 상품 형태</th>
+          <th scope="col">핵심 판단 근거</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">신규 가입 (실속·가성비 중시)</th>
+          <td>3~10년 만기 순수보장형</td>
+          <td>월 보험료 최소화, 차액은 고금리 예·적금 또는 비상금 계좌로 분리 운용</td>
+        </tr>
+        <tr>
+          <th scope="row">차량 교체·운전 중단 가능성 있음</th>
+          <td>1~3년 단기 순수보장형</td>
+          <td>운전 중단 시 중도해지 위약금·사업비 손실 없이 유연하게 종료 가능</td>
+        </tr>
+        <tr>
+          <th scope="row">2022~2025년 구계약 만기환급형 보유</th>
+          <td>기존 계약 유지 + 부족 특약만 보완</td>
+          <td>변호사선임비용 자부담 0% 구약관 보존 및 해지 시 누적 사업비 손실 확정 방지</td>
+        </tr>
+        <tr>
+          <th scope="row">강제 저축 목적 (만기까지 절대 유지)</th>
+          <td>비갱신 표준 만기환급형 (저해지 제외)</td>
+          <td>상품설명서상 최저보증이율 기준 환급률과 갱신형 특약 혼재 여부 확인 필수</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="sec-5">
+  <h2>5. 실행 절차 및 조건 변경 전·후 실전 시뮬레이션 3종</h2>
+  <p>실제 가입·유지 의사결정에서 만기환급형과 순수보장형의 차이를 체감할 수 있도록 20년 만기 기회비용 비교, 경과 연수별 중도해지 환급률 비교, 2026~2027년 변호사선임비용 개정 약관 대응 리모델링 비교 등 3가지 정량 시뮬레이션을 구성했습니다. 아래 수치는 동일한 핵심 보장 구성을 전제로 한 표준화 비교 모델이며, 실제 상품별 금액은 각 보험사 청약 설계서의 해약환급금 예시표를 통해 확인해야 합니다.</p>
+
+  <div class="sim-card">
+    <h3>시뮬레이션 1. 20년 만기 순수보장형 vs 만기환급형 vs 차액 분리적립 비교</h3>
+    <p><strong>1) 전제 조건:</strong> 만 35세 자가용 운전자, 20년 납 20년 만기(총 240개월), 핵심 보장(교통사고처리지원금·벌금·변호사선임비용·부상치료비) 동일 구성, 순수보장형 월 보험료 15,000원(기준 지수 100.0) 대비 만기환급형은 적립보험료 월 25,000원을 추가해 총 월 40,000원 납입. 비교안(분리적립)은 순수보장형 가입 후 차액 월 25,000원을 연 3.0% 단리 정기적금(이자소득세 15.4% 원천징수 후 실효 약 2.538%)으로 240개월 적립한 경우로 설정했습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>표 6. 시뮬레이션 1 — 20년 만기 총납입액·만기수령액·실질 순자산 비교</caption>
+        <thead>
+          <tr>
+            <th scope="col">비교 항목 (20년·240개월 기준)</th>
+            <th scope="col">안 A. 순수보장형 단독</th>
+            <th scope="col">안 B. 만기환급형 (적립 포함)</th>
+            <th scope="col">안 C. 순수보장형 + 차액 분리적립</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">월 납입 총액</th>
+            <td>15,000원 (지수 100.0)</td>
+            <td>40,000원 (보장 15,000 + 적립 25,000)</td>
+            <td>40,000원 (보험 15,000 + 적금 25,000)</td>
+          </tr>
+          <tr>
+            <th scope="row">20년 총 납입원금</th>
+            <td>3,600,000원</td>
+            <td>9,600,000원 (적립원금 6,000,000원)</td>
+            <td>9,600,000원 (적금원금 6,000,000원)</td>
+          </tr>
+          <tr>
+            <th scope="row">만기 수령 예상액 (세후)</th>
+            <td>0원 (소멸성)</td>
+            <td>약 6,150,000원 (사업비 차감 후 부리)</td>
+            <td>7,529,145원 (원금 600만 + 세후이자 152.9만)</td>
+          </tr>
+          <tr>
+            <th scope="row">총납입액 대비 만기 환급률</th>
+            <td>0.0%</td>
+            <td>약 64.1%</td>
+            <td>78.4% (별도 적립자산 기준)</td>
+          </tr>
+          <tr>
+            <th scope="row">만기 시 순자산 차이 (안 B 대비)</th>
+            <td>기준 보장만 수령</td>
+            <td>기준점 (6,150,000원 회수)</td>
+            <td>+1,379,145원 더 유리</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>3) 결과 해석:</strong> 동일한 월 40,000원의 현금흐름을 투입하더라도 만기환급형(안 B)은 적립보험료 600만원에서 사업비가 먼저 공제된 뒤 공시이율이 적용되므로 만기 수령액이 약 615만원(총납입 960만원 대비 64.1%) 수준에 머뭅니다. 반면 순수보장형과 연 3.0% 적금을 분리 운용한 안 C는 세후 7,529,145원을 확보해 안 B 대비 약 137만 9천 원 이상 유리하며, 중도 자금이 필요할 때도 보험 보장을 깨지 않고 적금만 해지할 수 있는 유동성 우위까지 확보됩니다.</p>
+  </div>
+
+  <div class="sim-card">
+    <h3>시뮬레이션 2. 가입 경과 연수별 중도해지 환급률과 원금손실 구간 비교</h3>
+    <p><strong>1) 전제 조건:</strong> 시뮬레이션 1과 동일한 만기환급형(월 40,000원, 20년 납 20년 만기, 이 중 적립보험료 월 25,000원) 계약자가 차량 매각·이민·보장 리모델링 등의 사유로 경과 기간 1년, 3년, 5년, 10년, 20년 만기 시점에 각각 계약을 해지할 때의 표준 해지환급률 추이를 비교했습니다. 무해지형 병행 선택 시 20년 납입 완료 전 환급률은 0%로 고정됩니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>표 7. 시뮬레이션 2 — 경과 기간별 누적 납입액 대비 중도해지 환급률 비교 (표준 만기환급형 모델)</caption>
+        <thead>
+          <tr>
+            <th scope="col">해지 시점</th>
+            <th scope="col">누적 총납입액</th>
+            <th scope="col">표준 만기환급형 해지환급금(추정)</th>
+            <th scope="col">총납입 대비 환급률</th>
+            <th scope="col">무해지 환급형 환급금</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">1년 경과 (12회)</th>
+            <td>480,000원</td>
+            <td>약 25,000원 ~ 60,000원</td>
+            <td>약 5% ~ 12%</td>
+            <td>0원 (0%)</td>
+          </tr>
+          <tr>
+            <th scope="row">3년 경과 (36회)</th>
+            <td>1,440,000원</td>
+            <td>약 320,000원 ~ 460,000원</td>
+            <td>약 22% ~ 32%</td>
+            <td>0원 (0%)</td>
+          </tr>
+          <tr>
+            <th scope="row">5년 경과 (60회)</th>
+            <td>2,400,000원</td>
+            <td>약 840,000원 ~ 1,080,000원</td>
+            <td>약 35% ~ 45%</td>
+            <td>0원 (0%)</td>
+          </tr>
+          <tr>
+            <th scope="row">10년 경과 (120회)</th>
+            <td>4,800,000원</td>
+            <td>약 2,350,000원 ~ 2,700,000원</td>
+            <td>약 49% ~ 56%</td>
+            <td>0원 (0%)</td>
+          </tr>
+          <tr>
+            <th scope="row">20년 만기 (240회)</th>
+            <td>9,600,000원</td>
+            <td>약 6,150,000원</td>
+            <td>약 64.1%</td>
+            <td>만기 시 약정 환급</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>3) 결과 해석:</strong> 가입 후 3년 이내 해지 시 누적 납입액 144만원 중 68~78%가 이미 소멸·사업비로 차감되어 32~46만원 수준만 회수되며, 5년 시점에도 총납입 대비 환급률은 절반에 못 미치는 35~45% 구간에 머뭅니다. 따라서 5~10년 내 차량 보유 형태가 바뀌거나 새로운 교통법규에 맞춰 증권을 교체할 가능성이 있다면, 처음부터 적립보험료를 넣지 않는 편이 해지 시 매몰비용을 원천 차단하는 전략입니다.</p>
+  </div>
+
+  <div class="sim-card">
+    <h3>시뮬레이션 3. 2026~2027년 변호사선임비용 개정 환경에서 구계약 유지 vs 전면 갈아타기 비교</h3>
+    <p><strong>1) 전제 조건:</strong> 2023년에 월 35,000원(보장 15,000원 + 적립 20,000원, 20년 만기) 만기환급형 운전자보험에 가입해 3년간 총 1,260,000원을 납입한 운전자가 2027년 기준 형사사건 1심 변호사 수임료 1,000만원 발생 상황을 가정해, ① 구계약 해지 후 2027년 신규 순수보장형(월 15,000원, 정액 심급별 한도+자기부담금 50% 약관)으로 갈아탄 경우와 ② 구계약을 유지(또는 적립보험료만 감액)한 경우를 비교했습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>표 8. 시뮬레이션 3 — 2023년 구계약 유지 vs 2027년 개정 약관 갈아타기 실익 비교</caption>
+        <thead>
+          <tr>
+            <th scope="col">비교 항목</th>
+            <th scope="col">전략 1. 구계약 유지 (적립만 축소 검토)</th>
+            <th scope="col">전략 2. 해지 후 2027년 신규 정액형 갈아타기</th>
+            <th scope="col">전략 3. 해지 후 2027년 현물급부형 갈아타기</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">해지 시 기납입 손실</th>
+            <td>없음 (기존 적립금 보존)</td>
+            <td>누적 126만원 중 약 85만~95만원 손실 확정</td>
+            <td>누적 126만원 중 약 85만~95만원 손실 확정</td>
+          </tr>
+          <tr>
+            <th scope="row">변호사선임비용 약관 구조</th>
+            <td>구약관 (통합 3,000만~5,000만원, 자부담 0%)</td>
+            <td>개정 약관 (심급별 500만원 한도 + 자부담 50%)</td>
+            <td>현물급부형 (지정 변호사 선임, 자부담 0%)</td>
+          </tr>
+          <tr>
+            <th scope="row">1심 수임료 1,000만원 발생 시 보장</th>
+            <td>실제 수임료 기준 최대 1,000만원 보장</td>
+            <td>심급 한도·자부담 50% 적용 시 최대 250만원 보장</td>
+            <td>약관 기준 법률서비스 직접 제공 (선택 제한)</td>
+          </tr>
+          <tr>
+            <th scope="row">가입자 본인 실부담금</th>
+            <td>0원 (한도 내 전액)</td>
+            <td>750만원 이상 본인 부담</td>
+            <td>약정 범위 외 추가 선임 시 본인 부담</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>3) 결과 해석:</strong> 2022~2025년 구계약 만기환급형을 이미 3년 이상 유지 중이라면, 해지 시 초기 사업비 손실이 확정될 뿐 아니라 2026년 1월 개정으로 변호사선임비용 정액 담보가 심급별 한도와 자기부담금 50% 구조로 축소되어 사고 시 본인 부담이 수백만원 이상 커질 수 있습니다. 이 경우 기존 계약을 해지하지 말고 유지한 채 보험사 고객센터를 통해 불필요한 적립보험료만 최저 한도로 감액(배서)할 수 있는지 확인하고, 비탑승 중 사고나 공탁금 등 부족한 담보만 소액 단기 특약으로 보완하는 것이 가장 합리적입니다(근거: 금융감독원 2026년 5월 보험 갈아타기 주의 소비자경보).</p>
+  </div>
+
+  <h3>5-4. 운전자보험 만기환급 점검·청구 4단계 실행 절차</h3>
+  <p>현재 운전자보험 가입을 검토 중이거나 기존 만기환급형 계약을 보유한 운전자는 아래 4단계 절차에 따라 적립보험료 거품과 숨은 만기환급금을 점검할 수 있습니다.</p>
+  <ol>
+    <li><strong>설계서 보험료 분리 확인:</strong> 신규 가입 시 청약서 및 상품설명서에서 총 보험료를 보장보험료와 적립보험료로 구분해 확인하고, 순수보장형 대비 차액이 연 3% 이상 시중 예·적금 수익률보다 유리한지 대조합니다.</li>
+    <li><strong>기존 증권 적립보험료 배서 및 갱신형 분리 점검:</strong> 이미 만기환급형에 가입해 있다면 콜센터를 통해 적립보험료 감액(배서) 가능 여부와 증권 내 갱신형 특약 포함 여부를 확인해 만기환급금 잠식을 방지합니다.</li>
+    <li><strong>변호사선임비용·부상치료비 약관 세대 대조:</strong> 2025년 이전 가입분은 자기부담금 없는 변호사선임비용 약관 여부를 확인해 무작정 해지하지 말고 유지·보완 전략을 우선 검토합니다.</li>
+    <li><strong>만기 도래 즉시 청구 및 내보험찾아줌 조회:</strong> 만기 시점에는 이자율 하락과 3년 소멸시효 완성(휴면보험금 전환)을 막기 위해 만기 안내 통지 직후 계좌 수령을 신청하고, 과거 잊고 있던 만기보험금은 내보험찾아줌 포털에서 일괄 조회해 청구합니다.</li>
+  </ol>
+</section>
+
+<section id="faq">
+  <h2>6. 운전자보험 만기환급 자주 묻는 질문 (FAQ)</h2>
+  <div class="faq-item">
+    <h3>Q1. 운전자보험 만기환급형에 가입하면 내가 낸 보험료 100%를 다 돌려받나요?</h3>
+    <p>모든 계약이 총납입보험료의 100%를 돌려받는 것은 아니며, 실제 만기환급률은 적립보험료 비중과 사업비 공제 수준에 따라 총납입액의 50%대부터 100% 수준까지 설계별로 달라집니다. 보험료에서 보장보험료와 계약체결·관리비용인 사업비를 먼저 차감한 잔액만 공시이율로 적립되므로, 가입 전 상품설명서의 만기 시 예상환급률 표를 확인해야 합니다.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Q2. 운전자보험은 만기환급형과 순수보장형 중 어느 쪽이 유리한가요?</h3>
+    <p>2026~2027년 기준 법령·약관 변화가 잦은 운전자보험 특성상 월 1만~2만원대 순수보장형으로 가입하고 차액을 별도 예·적금으로 운용하는 편이 유동성과 실질 수익 면에서 유리한 경우가 많습니다. 만기환급형은 사업비 차감과 장기간 자금 동결이 발생하므로 강제 저축 목적 외에는 비용 효율이 낮아질 수 있습니다.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Q3. 만기환급형 운전자보험도 연말정산 세액공제를 받을 수 있나요?</h3>
+    <p>소득세법 제59조의4 및 동법 시행령 제118조의4에 따라 만기환급금이 총납입보험료를 초과하지 않는 보장성보험에 해당하면 근로소득자 연말정산 시 연 100만원 한도에서 12%(지방소득세 포함 실질 13.2%) 세액공제를 받을 수 있습니다. 반대로 만기환급금이 총납입보험료를 초과하는 저축성 설계 상품은 세액공제 대상에서 제외됩니다.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Q4. 만기환급형 운전자보험을 중도 해지하면 원금을 돌려받을 수 있나요?</h3>
+    <p>가입 후 1~5년 이내 초기 구간에 중도 해지하면 계약체결비용 등 초기 사업비 공제로 인해 해약환급금이 납입원금보다 현저히 적거나 0원에 가까울 수 있습니다. 특히 무해지·저해지 환급형으로 설계한 경우에는 납입기간 중 해지 시 환급금이 아예 없거나 일반형 대비 50% 이하로 축소됩니다.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Q5. 2026년 변호사선임비용 개정 이후 기존 만기환급형 운전자보험을 해지하고 갈아타야 하나요?</h3>
+    <p>2022~2025년에 가입한 기존 운전자보험은 자기부담금 없는 통합한도형 변호사선임비용 약관이 유지되는 경우가 많으므로 무조건 해지하고 갈아타면 오히려 불리해질 수 있습니다. 2026년 이후 신규 가입분부터 자기부담금 50% 및 심급별 한도 분리(또는 현물급부형)가 적용되므로, 기존 계약을 유지하면서 부족한 특약만 추가 보완하는 방안이 합리적입니다.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Q6. 자동차보험도 운전자보험처럼 만기환급형이 있나요?</h3>
+    <p>자동차보험은 자동차손해배상 보장법에 따라 매년 가입해야 하는 1년 단위 의무보험이자 전액 소멸성 구조이므로 만기환급형 상품이 존재하지 않습니다. 반면 운전자보험은 운전자의 형사적·행정적 책임 비용을 보장하는 임의가입 장기손해보험으로, 계약자의 선택에 따라 적립보험료를 붙여 만기환급형으로 설계할 수 있습니다.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Q7. 운전자보험 만기가 지난 환급금을 늦게 청구하면 이자가 계속 붙나요?</h3>
+    <p>운전자보험 만기일 이후에도 환급금을 청구하지 않으면 약관상 경과 기간에 따라 적용 이율이 대폭 축소되며, 만기일로부터 3년이 지나 소멸시효가 완성되면 휴면보험금으로 분류되어 이자가 전혀 붙지 않습니다. 미청구 만기보험금과 휴면보험금은 생명·손해보험협회 내보험찾아줌 포털에서 본인인증 후 조회 및 청구할 수 있습니다.</p>
+  </div>
+</section>
+</article>
+</main>
+
+<footer class="doc-foot" data-nosnippet>
+  <p><strong>발행 주체:</strong> 운전자보험 만기환급 인사이트 | <strong>데이터 검증 기준일:</strong> <time datetime="2026-12-30">2026년 12월 30일</time> (2027년 적용 제도 반영)</p>
+  <p><strong>법적 고지 및 면책 안내:</strong> 본 페이지의 정보와 시뮬레이션 수치는 보험 제도·세법·약관 구조 이해를 돕기 위한 일반 정보 제공 목적의 표준화 예시이며, 특정 보험상품의 가입이나 해지를 권유하지 않습니다. 개인별 확정 보험료, 해약환급금, 공시이율 및 담보 한도는 가입 전 해당 보험사의 상품설명서와 약관을 반드시 직접 확인하시기 바랍니다.</p>
+</footer>
+</div>
+</body>
 </html>
